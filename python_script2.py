@@ -1,1 +1,0 @@
-print("This is a python file called Script 2")

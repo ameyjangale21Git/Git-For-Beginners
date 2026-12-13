@@ -10,3 +10,5 @@ def div_nums(a,b):
 def sub_nums(a,b):
     return a - b
 
+def power_nums(a,b):
+    return a ** b

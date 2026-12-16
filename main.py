@@ -7,3 +7,4 @@ if __name__ == "__main__":
     print(f"numbers power is: {power_nums(5,2)} !!")
     print(f"number multiplication is: {multiply_nums(3,4)} !!")
     print("Hello world")
+    print("Hello from everywhere")

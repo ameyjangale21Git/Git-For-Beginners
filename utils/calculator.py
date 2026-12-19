@@ -26,3 +26,5 @@ def multiply_nums(a,b):
 
 
     return a * b
+
+print("stash this too!")
